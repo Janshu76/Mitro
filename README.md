@@ -2,8 +2,6 @@
 
 # Mitro
 
-off campus code :- 29QKM5
-
 ### Regulatory-to-Engineering Review for Indian NBFCs
 
 **Trace an RBI / MeitY regulatory change from the source clause to the code that may need attention, with a human reviewer at every decision point.**
